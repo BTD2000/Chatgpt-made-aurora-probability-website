@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Aurora Atlas • Northern lights planner</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><nav>
+<strong><svg width="42" height="36" viewBox="0 0 42 36" fill="none" stroke="#65efc4" stroke-width="3.2" stroke-linecap="round"><path d="M2 25L13 6 9 30 24 3 20 30 34 8 31 27 40 15"/></svg>Aurora Atlas</strong>
+<button id="info"><span data-icon="help"></span> How it works</button>
+<button id="refresh" aria-label="Refresh forecasts" title="Refresh forecasts"><span data-icon="refresh"></span></button>
+</nav></header>
+<section class="scape"><div class="wrap">
+<label><span data-icon="pin"></span><b id="city"></b><span data-icon="down"></span><select id="place" aria-label="Destination"></select></label>
+<div class="headline"><strong id="chance"></strong><div><h1>Aurora viewing chance</h1><div id="night"></div></div></div>
+<div id="facts"></div>
+</div></section>
+<main class="wrap">
+<section class="panel">
+<div class="toolbar"><h2 id="month"></h2><button id="today">Today</button><button id="prev" aria-label="Previous month"><span data-icon="left"></span></button><button id="next" aria-label="Next month"><span data-icon="right"></span></button></div>
+<div id="grid"></div>
+<div class="legend"><span>Viewing chance</span><i></i>0–19%<i></i>20–39%<i></i>40–59%<i></i>60%+</div>
+<p id="status" role="status"></p>
+</section>
+<aside class="panel"><h2>Top destinations</h2><div id="subtitle"></div><div id="ranking"></div></aside>
+</main>
+<footer class="wrap">Approximate planning estimates · Local nights from 8 pm to 2 am · Weather by <a href="https://open-meteo.com/">Open-Meteo</a> · Space weather by <a href="https://www.swpc.noaa.gov/products/3-day-forecast">NOAA SWPC</a></footer>
+<dialog id="guide"><button id="close" aria-label="Close">×</button><h2>How it works</h2>
+<p>Choose a place, then select a night to compare all destinations. Dates refer to the evening at each location. Today follows the selected place’s clock.</p>
+<h3>What the percentage means</h3>
+<p>A rough estimate of seeing the northern lights at least once from a dark location between 8 pm and 2 am. These estimates use a simple, unvalidated model. Use them for comparing trips. Even a high value can mean a faint display.</p>
+<p>Each place has an assumed clear-night chance. The model adjusts it for forecast geomagnetic activity (Kp), available darkness, cloud cover, season and a small moonlight penalty. Moon icons show the approximate phase. A dot marks nights with some forecast input.</p>
+<h3>Forecast or planning estimate?</h3>
+<p>NOAA provides short-range Kp guidance for about three days. Open-Meteo cloud forecasts are requested for up to 16 days. Only available hours are used. Forecasts become less reliable with time.</p>
+<p>Missing inputs use typical activity (Kp 2) and a constant assumed cloud cover for each destination. Planning values can be similar for many nights. Past dates are estimates, never records of sightings. No account or location access is needed.</p>
+<p>See the included README for assumptions. <a href="https://en.ilmatieteenlaitos.fi/auroras-in-finland">Finnish Meteorological Institute viewing guide</a></p></dialog>
+<script src="app.js"></script></body></html>
